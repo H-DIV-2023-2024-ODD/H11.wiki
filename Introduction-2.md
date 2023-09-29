@@ -2,7 +2,7 @@
 # Introduction to teammates
 Group no - 11
 
-Name - Riya Kakatikar
+Name - Shrushti Hulbutte
 
 Mentor - Prof. Niranjan Muchandi
 
