@@ -1,5 +1,5 @@
 ## Need Statement:
-A Belagavi based industry needs an automatic or semi-automatic loading & unloading machine to increase productivity, reduce human effort and improve the safety during the manufacturing.
+A Belagavi based manufacturing industry requires an Automatic Filling Machine to address challenges related to accuracy and labor costs offering precise filling while reducing labor dependency and maintaining hygiene standards.
 ### 1.1 Question and Answer
 |Sl.No| Questions| Answer| Objectives| Constraints| Functions|
 |-----|----------|-------|----------|------------|----------|
@@ -13,3 +13,8 @@ A Belagavi based industry needs an automatic or semi-automatic loading & unloadi
 |08| What should be the specific work for the machine?|Loading and unloading|.|.|yes|
 |09| Machine should be portable or fixed?|The machine should be portable|yes|.|.|
 |10| Should the machine be automatic or semi-automatic?|The machine should be semi-automatic| yes|.|.|
+### 1.2 Basic Survey and Requirement's
+|Sl.No| Observation from surveys| Requirements|
+|-----|-------------------------|-------------|
+|01| Weight of machine| It should be easy to carry and transportable|
+|02| Number of operations| The machine should work fine for atleast 20-25 attempts|
