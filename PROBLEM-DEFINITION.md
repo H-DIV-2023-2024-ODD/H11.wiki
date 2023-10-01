@@ -27,7 +27,7 @@ Step 1: Prepare a list of design objective
 |01|Machine should be Semi-automatic|
 |02|Machine should be portable|
 |03|Machine should be user-friendly|
-### Problem definition version 1.1
+### Problem definition version 1.1:-
 An Industrialist need a semi-automated loading and unloading machine, which should be portable and user friendly with easy palcing of product in any direction.
 ## 1.4 Identify Constraints
 Step 1:Prepare a list of design constraints
@@ -37,7 +37,7 @@ Step 1:Prepare a list of design constraints
 |02| The weight of the machine should be 1kg| 
 |03| Dimesnions 2 cubic feet|
 |04| Cost of the machine should be within Rs.3000|
-### Problem definition version 1.2
+### Problem definition version 1.2:-
 Design a semi-automatic loading and unloading machine which is able to do accurate loading and unloading process ,which is portable and user-friendly. Machine must not exceed volume of 2 cubic feet ,budget to build should not exceed Rs.3000.
 ## 1.5 Establish functions
 |Sl.No| Functions|
@@ -45,4 +45,7 @@ Design a semi-automatic loading and unloading machine which is able to do accura
 |01|Loading and Unloading|
 |02|Should have obstacle detection system|
 |03|Indication of work in progress|
+### Problem definition version 1.3:-
+Design a semi-automatic loading and unloading machine which is able of accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .Machine is portable and user friendly .Machine must not exceed volume of 2 cubic feet, budget to build should not exceed Rs.3000.
+
 
