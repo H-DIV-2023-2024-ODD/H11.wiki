@@ -18,3 +18,13 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |-----|-------------------------|-------------|
 |01| Weight of machine| It should be easy to carry and transportable|
 |02| Number of operations| The machine should work fine for atleast 20-25 attempts|
+|03| No. of load and unload to be done| 0ne unit per time|
+|04| Materials to be used| Acrylic|
+### 1.3 Identifying client's objectives
+Step 1: Prepare list of design objective
+|Sl. No| Ojectives|
+|------|----------|
+|01|Machine should be Semi-automatic|
+|02|Machine should be portable|
+|03|Machine should be user-friendly|
+
