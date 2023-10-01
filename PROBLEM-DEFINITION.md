@@ -1,6 +1,6 @@
 ## Need Statement:
 A Belagavi based manufacturing industry requires an Automatic Filling Machine to address challenges related to accuracy and labor costs offering precise filling while reducing labor dependency and maintaining hygiene standards.
-### 1.1 Question and Answer
+## 1.1 Question and Answer
 |Sl.No| Questions| Answer| Objectives| Constraints| Functions|
 |-----|----------|-------|----------|------------|----------|
 |01| what should be maximum weight of machine?| 1kg|.|yes|.|
@@ -13,18 +13,28 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |08| What should be the specific work for the machine?|Loading and unloading|.|.|yes|
 |09| Machine should be portable or fixed?|The machine should be portable|yes|.|.|
 |10| Should the machine be automatic or semi-automatic?|The machine should be semi-automatic| yes|.|.|
-### 1.2 Basic Survey and Requirement's
+## 1.2 Basic Survey and Requirement's
 |Sl.No| Observation from surveys| Requirements|
 |-----|-------------------------|-------------|
 |01| Weight of machine| It should be easy to carry and transportable|
 |02| Number of operations| The machine should work fine for atleast 20-25 attempts|
 |03| No. of load and unload to be done| 0ne unit per time|
 |04| Materials to be used| Acrylic|
-### 1.3 Identifying client's objectives
-Step 1: Prepare list of design objective
+## 1.3 Identifying client's objectives
+Step 1: Prepare a list of design objective
 |Sl. No| Ojectives|
 |------|----------|
 |01|Machine should be Semi-automatic|
 |02|Machine should be portable|
 |03|Machine should be user-friendly|
+### Problem definition version 1.1
+An Industrialist need a semi-automated loading and unloading machine, which should be portable and user friendly with easy palcing of product in any direction.
+## 1.4 Identify Constraints
+Step 1:Prepare a list of design constraints
+|Sl.No| Constraints|
+|-----|------------|
+|01| Machine should be less weighted|
+|02| The weight of the machine should be 1kg| 
+|03| Dimesnions 2 cubic feet|
+|04| Cost of the machine should be within Rs.3000|
 
