@@ -1,5 +1,5 @@
 ## Need Statement:
-A Belgavi based manufacturing industry requires an Automatic Filling Machine to address challenges related to accuracy and labour costs offering precise filling while reducing labour dependency and maintaining hygiene standards.
+A Belagavi based manufacturing industry requires an Automatic Filling Machine to address challenges related to accuracy and labour costs offering precise filling while reducing labour dependency and maintaining hygiene standards.
 ## 1.1 Question and Answer
 |Sl.No| Questions| Answer| Objectives| Constraints| Functions|
 |-----|----------|-------|----------|------------|----------|
@@ -30,8 +30,9 @@ Step 1: Prepare a list of design objective
 |01|Machine should be Semi-automatic|
 |02|Machine should be portable|
 |03|Machine should be user-friendly|
+|04| It should be clean and hygienic|
 ### Problem definition version 1.1:-
-An Industrialist need a semi-automated loading and unloading machine, which should be portable and user friendly with easy placing of product in any direction.
+An Industrialist need a automatic loading and unloading machine, which should be portable and user friendly with easy placing of product in any direction.
 ## 1.4 Identify Constraints
 Step 1:Prepare a list of design constraints
 |Sl. No| Constraints|
@@ -39,9 +40,9 @@ Step 1:Prepare a list of design constraints
 |01| Machine should be less weighted|
 |02| The weight of the machine should be 1 kg| 
 |03| Dimensions 2 cubic feet|
-|04| Cost of the machine should be within Rs.3000|
+|04| Cost of the machine should be Rs.3000|
 ### Problem definition version 1.2:-
-Design a semi-automatic loading and unloading machine which is able to do accurate loading and unloading process ,which is portable and user-friendly. Machine must not exceed volume of 2 cubic feet ,budget to build should cost maximum of Rs.3000.
+Design a automatic loading and unloading machine which is able to do accurate loading and unloading process ,which is portable and user-friendly. Machine must not exceed volume of 2 cubic feet ,budget to build should cost maximum of Rs.3000.
 ## 1.5 Establish functions
 |Sl. No| Functions|
 |-----|----------|
@@ -49,6 +50,6 @@ Design a semi-automatic loading and unloading machine which is able to do accura
 |02|Should have obstacle detection system|
 |03|Indication of work in progress|
 ### Problem definition version 1.3:-
-Design a semi-automatic loading and unloading machine which is able of accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .Machine is portable and user friendly .Machine must not exceed volume of 2 cubic feet, budget to build single machine should be Rs.3000.
+Design a automatic loading and unloading machine which is able of accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .Machine is portable and user friendly .Machine must not exceed volume of 2 cubic feet, budget to build single machine should be Rs.3000.
 
 
