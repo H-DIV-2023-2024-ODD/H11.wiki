@@ -50,6 +50,6 @@ Design a automatic loading and unloading machine which is able to do accurate lo
 |02|Should have obstacle detection system|
 |03|Indication of work in progress|
 ### Problem definition version 1.3:-
-Design a automatic loading and unloading machine which is able of accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .Machine is portable and user friendly .Machine must not exceed volume of 2 cubic feet, budget to build single machine should be Rs.3000.
+Design a automatic loading and unloading machine which is able for accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .Machine is portable and user friendly .This system will help in reducing Labour dependency and maintain hygiene. Machine must not exceed volume of 2 cubic feet, budget to build single machine should be Rs.3000.
 
 
