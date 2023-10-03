@@ -12,9 +12,11 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |07| What should be the budget of the machine ?|It should cost maximum 3000/-|-|yes|-|
 |08| What should be the specific work for the machine?|Loading and unloading|-|-|yes|
 |09| Machine should be portable or fixed?|The machine should be portable|yes|-|-|
-|10| Should the machine be automatic or semi-automatic?|The machine should be fully automatic| yes|-|-|
-|11| What other features are expected?|It must be clean and hygienic, It should have a indicator to signal process completion, It must help in reducing labour dependency.|yes|-|-|
-|12| For what purpose do you require these machines?| In industries for production of beverages and and soft drinks|yes|-|-|
+|10|Which colour do you prefer for the machines? |Black or Brown|-|yes|-|
+|11| Should the machine be automatic or semi-automatic?|The machine should be fully automatic| yes|-|-|
+|12| How much warranty should the machine have?| 5 years|-|yes|-|
+|13| What other features are expected?|It must be clean and hygienic, It should have a indicator to signal process completion, It must help in reducing labour dependency.|yes|-|-|
+|14| For what purpose do you require these machines?| In industries for production of beverages and and soft drinks|yes|-|-|
 
 ## 1.2 Basic Survey and Requirement's
 |Sl.No| Observation from surveys| Requirements|
