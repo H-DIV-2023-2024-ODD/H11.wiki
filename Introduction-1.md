@@ -5,7 +5,7 @@ Name - Riya Kakatikar
 
 Mentor - Prof. Niranjan Muchandi
 
-Project name - Automatic- Filling Machine
+Project name - Forklift Robot
 
 |Sl.No| Name| Address| Hobbies| Photo|
 |-----|-----|--------|--------|------|
