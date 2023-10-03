@@ -6,7 +6,7 @@ Name - Shrushti Hulbutte
 
 Mentor - Prof. Niranjan Muchandi
 
-Project name - Forklift robot
+Project name - Automatic- Filling Machine
 
 |Sl.No| Name| Address| Hobbies| Photo|
 |-----|-----|--------|--------|------|
