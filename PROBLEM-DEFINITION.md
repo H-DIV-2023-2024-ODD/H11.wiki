@@ -3,12 +3,15 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 ## 1.1 Question and Answer
 |Sl.No| Questions| Answer| Objectives| Constraints| Functions|
 |-----|----------|-------|----------|------------|----------|
-|01| What is budget allocated for acquiring the machine?|Its around 10k|
+|01| What is budget allocated for acquiring the machine?|Its around 10k|_|_|yes|
 |02| What are the specific products that need to be filled using this machine?| We need to fill varoius liquids including bevarages|
-|03| What is the expected timeline for implementing the machine?| Within few months|
+|03| What is the expected timeline for implementing the machine?| Within few months|_|yes|_|
 |04| Have we conducted a cost-benifit analysis to determine the potential savings in labour costs?| yes we can save 30% in labour costs annually with new machine|
-|05| What is the environmental impact of The Automatic Filling Machine?| We are exploring eco-friendly options for machines operation and packaging  materials|
+|05| What is the environmental impact of The Automatic Filling Machine?| We are exploring eco-friendly options for mac hines operation and packaging  materials|
 |06| What are the specific technical specification and capabilities you are looking for in this machine?| We need a machine with a speed of atleast 50 containers per minute and ability to handle different viscocities of liquids|
+|07| How will we ensure the Automatic Filling Machine meets hygiene standards?| It must adhere to ISO 22000 standards and undergo regular inspections|
+|08| What's the expected impact on our workforce with the implementation of the new machine?| Some employes will need to be trained to operate and maintain the machine|
+|09| How will the Automatic Filling Machine integrate into our existing production line?| It will be integrated through PLC(Programmable Logic Controller) and should be compatible with our existing control system|
 
 
 ## 1.2 Basic Survey and Requirement's
