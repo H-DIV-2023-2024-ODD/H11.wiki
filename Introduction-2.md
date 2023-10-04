@@ -2,8 +2,6 @@
 # Introduction to teammates
 Group no - 11
 
-Name - Shrushti Hulbutte
-
 Mentor - Prof. Niranjan Muchandi
 
 Project name - Forklift Robot
