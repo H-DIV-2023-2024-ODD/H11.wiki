@@ -6,8 +6,10 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |01| What is budget allocated for acquiring the machine?|Its around 10k|
 |02| What are the specific products that need to be filled using this machine?| We need to fill varoius liquids including bevarages|
 |03| What is the expected timeline for implementing the machine?| Within few months|
-|04| Have we conducted a cost-benifit analysis to determine the potential savings in labour costs?| yes we can save 30% in labour costs annually|
-|04| 
+|04| Have we conducted a cost-benifit analysis to determine the potential savings in labour costs?| yes we can save 30% in labour costs annually with new machine|
+|05| What is the environmental impact of The Automatic Filling Machine?| We are exploring eco-friendly options for machines operation and packaging  materials|
+|06| What are the specific technical specification and capabilities you are looking for in this machine?| We need a machine with a speed of atleast 50 containers per minute and ability to handle different viscocities of liquids|
+
 
 ## 1.2 Basic Survey and Requirement's
 |Sl.No| Observation from surveys| Requirements|
