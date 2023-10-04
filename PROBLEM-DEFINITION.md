@@ -3,20 +3,11 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 ## 1.1 Question and Answer
 |Sl.No| Questions| Answer| Objectives| Constraints| Functions|
 |-----|----------|-------|----------|------------|----------|
-|01| what should be maximum weight of machine?| 1 kg|-|yes|-|
-|02| Do you need any obstacle detection system?|yes|-|-|yes|
-|03| It should be user-friendly or not?| yes|yes|-|-|
-|04| Do you need any indication for work in process?|yes|-|-|yes|
-|05| What should be the size of the machine?|2ft X 2ft X 2ft|-|yes|-|
-|06| At a time how many products should be loaded?|One at a time|-|yes|-|
-|07| What should be the budget of the machine ?|It should cost maximum 3000/-|-|yes|-|
-|08| What should be the specific work for the machine?|Loading and unloading|-|-|yes|
-|09| Machine should be portable or fixed?|The machine should be portable|yes|-|-|
-|10|Which colour do you prefer for the machines? |Black or Brown|-|yes|-|
-|11| Should the machine be automatic or semi-automatic?|The machine should be fully automatic| yes|-|-|
-|12| How much warranty should the machine have?| 5 years|-|yes|-|
-|13| What other features are expected?|It must be clean and hygienic, It should have a indicator to signal process completion, It must help in reducing labour dependency.|yes|-|-|
-|14| For what purpose do you require these machines?| In industries for production of beverages and and soft drinks|yes|-|-|
+|01| What is budget allocated for acquiring the machine?|Its around 10k|
+|02| What are the specific products that need to be filled using this machine?| We need to fill varoius liquids including bevarages|
+|03| What is the expected timeline for implementing the machine?| Within few months|
+|04| Have we conducted a cost-benifit analysis to determine the potential savings in labour costs?| yes we can save 30% in labour costs annually|
+|04| 
 
 ## 1.2 Basic Survey and Requirement's
 |Sl.No| Observation from surveys| Requirements|
