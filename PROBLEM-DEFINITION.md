@@ -9,7 +9,7 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |04| Have we conducted a cost-benifit analysis to determine the potential savings in labour costs?| yes we can save 30% in labour costs annually with new machine|
 |05| What is the environmental impact of The Automatic Filling Machine?| We are exploring eco-friendly options for mac hines operation and packaging  materials|
 |06| What are the specific technical specification and capabilities you are looking for in this machine?| We need a machine with a speed of atleast 50 containers per minute and ability to handle different viscocities of liquids|
-|07| How will we ensure the Automatic Filling Machine meets hygiene standards?| It must adhere to ISO 22000 standards and undergo regular inspections|
+|07| How will we ensure the Automatic Filling Machine meets hygiene standards?| It should faciliate easy cleaning and sanitization to maintain hygiene|
 |08| What's the expected impact on our workforce with the implementation of the new machine?| Some employes will need to be trained to operate and maintain the machine|
 |09| How will the Automatic Filling Machine integrate into our existing production line?| It will be integrated through PLC(Programmable Logic Controller) and should be compatible with our existing control system|
 
@@ -17,10 +17,10 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 ## 1.2 Basic Survey and Requirement's
 |Sl.No| Observation from surveys| Requirements|
 |-----|-------------------------|-------------|
-|01| Weight of machine| It should be easy to carry and transportable|
-|02| Number of operations| The machine should work fine for at least 20-25 attempts|
-|03| No. of load and unload to be done| one unit per time|
-|04| Materials to be used| Acrylic|
+|01| Budget Requirements| Machine should built with minimum budget|
+|02| Technical specification| It must meet specific technical criteria,including minimum filling speed|
+|03| Hygiene standards| Easy cleaning and sanitization|
+|04| Timeline| Machine should be fully operational within few months|
 ## 1.3 Identifying client's objectives
 Step 1: Prepare a list of design objective
 |Sl. No| Objectives|
