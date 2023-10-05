@@ -8,7 +8,7 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |03| What is the expected timeline for implementing the machine?| Within few months|_|yes|_|
 |04| Have we conducted a cost-benifit analysis to determine the potential savings in labour costs?| yes we can save 30% in labour costs annually with new machine|
 |05| What is the environmental impact of The Automatic Filling Machine?| We are exploring eco-friendly options for mac hines operation and packaging  materials|
-|06| What are the specific technical specification and capabilities you are looking for in this machine?| We need a machine with a speed of atleast 50 containers per minute and ability to handle different viscocities of liquids|
+|06| What are the specific technical specification and capabilities you are looking for in this machine?| We need a machine with a speed of atleast 10 containers per minute and ability to handle different viscocities of liquids|
 |07| How will we ensure the Automatic Filling Machine meets hygiene standards?| It should faciliate easy cleaning and sanitization to maintain hygiene|
 |08| What's the expected impact on our workforce with the implementation of the new machine?| Some employes will need to be trained to operate and maintain the machine|
 |09| How will the Automatic Filling Machine integrate into our existing production line?| It will be integrated through PLC(Programmable Logic Controller) and should be compatible with our existing control system|
@@ -25,29 +25,29 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 Step 1: Prepare a list of design objective
 |Sl. No| Objectives|
 |------|----------|
-|01|Machine should be Semi-automatic|
-|02|Machine should be portable|
-|03|Machine should be user-friendly|
-|04| It should be clean and hygienic|
+|01| Reduce Labour Costs|
+|02| Maintain Hygiene Standards|
+|03| Improve filling accuracy|
+|04| User friendly|
 ### Problem definition version 1.1:-
-An Industrialist need a automatic loading and unloading machine, which should be portable and user friendly with easy placing of product in any direction.
+Design a automatic filling machine, Which is able to do accurate and Hygienic filling process,It should be user friendly.
 ## 1.4 Identify Constraints
 Step 1:Prepare a list of design constraints
 |Sl. No| Constraints|
 |-----|------------|
-|01| Machine should be less weighted|
-|02| The weight of the machine should be 1 kg| 
-|03| Dimensions 2 cubic feet|
-|04| Cost of the machine should be Rs.3000|
+|01| Cost of machine should be within 10,000|
+|02| The machine should meet hygiene and safety regulations|
+|03| Machine should fill atleast 10 bottles per minute|
+|04| Machine should made up of non toxic materials|
+
 ### Problem definition version 1.2:-
-Design a automatic loading and unloading machine which is able to do accurate loading and unloading process ,which is portable and user-friendly. Machine must not exceed volume of 2 cubic feet ,budget to build should cost maximum of Rs.3000.
+Design an automatic filling machine, which is able to do accurate and hygienic filling process, it should be portable and user friendly.should be able to fill atleast ten bottles (each 1 litre) per minute, budget to build should not exceed Rs. 10,000 and it should work for 3 hours continuously.
 ## 1.5 Establish functions
 |Sl. No| Functions|
 |-----|----------|
-|01|Loading and Unloading|
-|02|Should have obstacle detection system|
-|03|Indication of work in progress|
+|01| Filling the bottle
+|02| Filling should done cleanly|
+|03| Indicate that process should be completed to user|
+|04| It should detect the level of liquid in bottle|
 ### Problem definition version 1.3:-
-Design an automatic loading and unloading machine which is able for accurate loading and unloading , machine have obstacle detection system and it should have indication of work in progress using of LED light .Machine is portable and user friendly .This system will help in reducing Labour dependency and maintain hygiene. Machine must not exceed volume of 2 cubic feet, budget to build single machine should be Rs.3000.
-
-
+Design an automatic filling machine, which is able to do accurate and hygienic filling process, it should be portable and user-friendly. should be able to cap at least ten bottles (each 1 litre) per minute, budget to build should not exceed Rs. 10,000 and it should work for 3 hours continuously. Machine should indicate the user after filling process is complete and Detect the level of liquid in the bottle.
