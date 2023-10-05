@@ -11,7 +11,7 @@ A Belagavi based manufacturing industry requires an Automatic Filling Machine to
 |06| What are the specific technical specification and capabilities you are looking for in this machine?| We need a machine with a speed of atleast 10 containers per minute and ability to handle different viscocities of liquids|
 |07| How will we ensure the Automatic Filling Machine meets hygiene standards?| It should faciliate easy cleaning and sanitization to maintain hygiene|
 |08| What's the expected impact on our workforce with the implementation of the new machine?| Some employes will need to be trained to operate and maintain the machine|
-|09| How will the Automatic Filling Machine integrate into our existing production line?| It will be integrated through PLC(Programmable Logic Controller) and should be compatible with our existing control system|
+
 
 
 ## 1.2 Basic Survey and Requirement's
